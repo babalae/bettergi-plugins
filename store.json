@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "name": "BetterGI 官方插件",
+  "updated_at": "2026-12-05T07:48:44Z",
+  "nuget_source": "https://api.nuget.org/v3/index.json",
+  "categories": [
+    {
+      "id": "ocr",
+      "name": "OCR 模型"
+    },
+    {
+      "id": "teleport",
+      "name": "传送"
+    },
+    {
+      "id": "language",
+      "name": "语言"
+    },
+    {
+      "id": "resource",
+      "name": "资源"
+    }
+  ],
+  "plugins": [
+    {
+      "id": "ppocr_v5",
+      "name": "PaddleOCR V5 中文",
+      "summary": "PP-OCRv5 中文识别模型，也能识别英文和日文。",
+      "authors": [
+        "BetterGI"
+      ],
+      "categories": [
+        "ocr"
+      ],
+      "homepage": "https://github.com/babalae/bettergi-plugins",
+      "icon": "ppocr_v5/icon.png",
+      "cover": "ppocr_v5/cover.png",
+      "readme": "ppocr_v5/README.md",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "sdk_version": "0.67.2-alpha.3",
+          "max_host_version": "",
+          "released_at": "2026-12-05",
+          "changelog": "- 首个版本。",
+          "packages": [
+            {
+              "url": "https://github.com/babalae/bettergi-plugins/releases/download/ppocr_v5-1.0.0/ppocr_v5-1.0.0.zip",
+              "size": 18831659,
+              "sha256": "e607dcbb115fad1e5348f3b2101a181684ef14cd5eea77e1684f868ae8823bdb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ppocr_v5_latin",
+      "name": "PaddleOCR V5 拉丁语系",
+      "summary": "PP-OCRv5 拉丁字母语言识别，适用于法语、德语、西班牙语、意大利语等客户端。",
+      "authors": [
+        "BetterGI"
+      ],
+      "categories": [
+        "ocr"
+      ],
+      "homepage": "https://github.com/babalae/bettergi-plugins",
+      "icon": "ppocr_v5_latin/icon.png",
+      "cover": "ppocr_v5_latin/cover.png",
+      "readme": "ppocr_v5_latin/README.md",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "sdk_version": "0.67.2-alpha.3",
+          "max_host_version": "",
+          "released_at": "2026-12-05",
+          "changelog": "- 首个版本。",
+          "packages": [
+            {
+              "url": "https://github.com/babalae/bettergi-plugins/releases/download/ppocr_v5_latin-1.0.0/ppocr_v5_latin-1.0.0.zip",
+              "size": 11986009,
+              "sha256": "21445a5246533e16bba808724bd9477f83fe486b0f4977a8fcd489d73ba17057"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ppocr_v5_eslav",
+      "name": "PaddleOCR V5 斯拉夫语系",
+      "summary": "PP-OCRv5 斯拉夫语言识别，适用于俄语、乌克兰语、白俄罗斯语客户端。",
+      "authors": [
+        "BetterGI"
+      ],
+      "categories": [
+        "ocr"
+      ],
+      "homepage": "https://github.com/babalae/bettergi-plugins",
+      "icon": "ppocr_v5_eslav/icon.png",
+      "cover": "ppocr_v5_eslav/cover.png",
+      "readme": "ppocr_v5_eslav/README.md",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "sdk_version": "0.67.2-alpha.3",
+          "max_host_version": "",
+          "released_at": "2026-12-05",
+          "changelog": "- 首个版本。",
+          "packages": [
+            {
+              "url": "https://github.com/babalae/bettergi-plugins/releases/download/ppocr_v5_eslav-1.0.0/ppocr_v5_eslav-1.0.0.zip",
+              "size": 12050439,
+              "sha256": "2df406357cdf29f189a503db6bccc31acafa59e6dd0e9ee50938dbe20cf77b15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ppocr_v5_korean",
+      "name": "PaddleOCR V5 韩文",
+      "summary": "PP-OCRv5 韩文识别，适用于韩语客户端。",
+      "authors": [
+        "BetterGI"
+      ],
+      "categories": [
+        "ocr"
+      ],
+      "homepage": "https://github.com/babalae/bettergi-plugins",
+      "icon": "ppocr_v5_korean/icon.png",
+      "cover": "ppocr_v5_korean/cover.png",
+      "readme": "ppocr_v5_korean/README.md",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "sdk_version": "0.67.2-alpha.3",
+          "max_host_version": "",
+          "released_at": "2026-12-05",
+          "changelog": "- 首个版本。",
+          "packages": [
+            {
+              "url": "https://github.com/babalae/bettergi-plugins/releases/download/ppocr_v5_korean-1.0.0/ppocr_v5_korean-1.0.0.zip",
+              "size": 13081894,
+              "sha256": "da6bf5229837a99701a861e95b38febb909477edcb3ed2aa25c289cff4cba4ae"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ppocr_v4",
+      "name": "PaddleOCR V4 中文",
+      "summary": "上一代 PP-OCRv4 中文识别模型，可与内置的 PP-OCRv6 对比效果。",
+      "authors": [
+        "BetterGI"
+      ],
+      "categories": [
+        "ocr"
+      ],
+      "homepage": "https://github.com/babalae/bettergi-plugins",
+      "icon": "ppocr_v4/icon.png",
+      "cover": "ppocr_v4/cover.png",
+      "readme": "ppocr_v4/README.md",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "sdk_version": "0.67.2-alpha.3",
+          "max_host_version": "",
+          "released_at": "2026-12-05",
+          "changelog": "- 首个版本。",
+          "packages": [
+            {
+              "url": "https://github.com/babalae/bettergi-plugins/releases/download/ppocr_v4-1.0.0/ppocr_v4-1.0.0.zip",
+              "size": 14562934,
+              "sha256": "8e61418959cd369277f7e45f34f624b3f18c5f041acd7aaae91fb7aa37bd4f10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ppocr_v4_en",
+      "name": "PaddleOCR V4 英文",
+      "summary": "PP-OCRv4 英文、数字识别模型，适用于英语客户端。",
+      "authors": [
+        "BetterGI"
+      ],
+      "categories": [
+        "ocr"
+      ],
+      "homepage": "https://github.com/babalae/bettergi-plugins",
+      "icon": "ppocr_v4_en/icon.png",
+      "cover": "ppocr_v4_en/cover.png",
+      "readme": "ppocr_v4_en/README.md",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "sdk_version": "0.67.2-alpha.3",
+          "max_host_version": "",
+          "released_at": "2026-12-05",
+          "changelog": "- 首个版本。",
+          "packages": [
+            {
+              "url": "https://github.com/babalae/bettergi-plugins/releases/download/ppocr_v4_en-1.0.0/ppocr_v4_en-1.0.0.zip",
+              "size": 11716166,
+              "sha256": "28aff0dcd6c865f5ff5f881211275cb78f35c04856a2354c30176a7eb23c473b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experimental_teleport",
+      "name": "实验传送",
+      "summary": "实验性传送：用页面状态机控制打开地图、切换区域、拖动和缩放，带设置界面。",
+      "authors": [
+        "BetterGI"
+      ],
+      "categories": [
+        "teleport"
+      ],
+      "homepage": "https://github.com/babalae/bettergi-plugins",
+      "icon": "experimental_teleport/icon.png",
+      "cover": "experimental_teleport/cover.png",
+      "readme": "experimental_teleport/README.md",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "sdk_version": "0.67.2-alpha.3",
+          "max_host_version": "",
+          "released_at": "2026-12-05",
+          "changelog": "- 首个版本：迁移 PR #3697 中实验模式的全部传送逻辑，提供插件设置界面。",
+          "packages": [
+            {
+              "url": "https://github.com/babalae/bettergi-plugins/releases/download/experimental_teleport-1.0.0/experimental_teleport-1.0.0.zip",
+              "size": 439804,
+              "sha256": "b47d16d9e99757e2a7044d97dcbe564089f26a0f777b89f351b581ee9be5d3ab"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lang_it",
+      "name": "语言：意大利语",
+      "summary": "意大利语界面，以及意大利语游戏客户端的识别文本。",
+      "authors": [
+        "BetterGI"
+      ],
+      "categories": [
+        "language"
+      ],
+      "homepage": "https://github.com/babalae/bettergi-plugins",
+      "icon": "lang_it/icon.png",
+      "cover": "lang_it/cover.png",
+      "readme": "lang_it/README.md",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "sdk_version": "0.67.2-alpha.3",
+          "max_host_version": "",
+          "released_at": "2026-12-05",
+          "changelog": "- 新增意大利语游戏语言：意大利语客户端的识别文本。",
+          "packages": [
+            {
+              "url": "https://github.com/babalae/bettergi-plugins/releases/download/lang_it-1.1.0/lang_it-1.1.0.zip",
+              "size": 198294,
+              "sha256": "d1d8a9422f991d33447b8255451b0ccea7f3d56c07d8fe1d3a8a7efd75341cba"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ncnn_models",
+      "name": "ncnn 模型",
+      "summary": "ncnn 推理后端所需的检测、识别与 YOLO 模型，安装后由主程序直接读取。",
+      "authors": [
+        "BetterGI"
+      ],
+      "categories": [
+        "resource"
+      ],
+      "homepage": "https://github.com/babalae/bettergi-plugins",
+      "icon": "ncnn_models/icon.png",
+      "cover": "ncnn_models/cover.png",
+      "readme": "ncnn_models/README.md",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "sdk_version": "0.67.2-alpha.3",
+          "max_host_version": "",
+          "released_at": "2026-12-05",
+          "changelog": "- 首个版本。",
+          "packages": [
+            {
+              "url": "https://github.com/babalae/bettergi-plugins/releases/download/ncnn_models-1.0.0/ncnn_models-1.0.0.zip",
+              "size": 44626996,
+              "sha256": "445c92d660897bedef96c30639209bd5242147019c015965747802f4d2eded41"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
