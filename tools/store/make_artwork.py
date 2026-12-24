@@ -59,6 +59,8 @@ class Artwork:
     # 图标上的主文字与角标文字（角标可为空）
     glyph: str
     badge: str = ""
+    # 语言图案下方的三色条，从左到右
+    flag: tuple[str, str, str] = ("#009246", "#FFFFFF", "#CE2B37")
 
 
 # 官方插件的图片参数
@@ -79,6 +81,8 @@ ARTWORKS: dict[str, Artwork] = {
                                      ("#7C3AED", "#C026D3"), "teleport", ""),
     "lang_it": Artwork("意大利语", "语言 · Italiano · 界面语言与游戏语言",
                        ("#047857", "#0F766E"), "language", "IT"),
+    "lang_fr": Artwork("法语", "语言 · Français · 界面语言",
+                       ("#1D4ED8", "#4338CA"), "language", "FR", flag=("#0055A4", "#FFFFFF", "#EF4135")),
     "ncnn_models": Artwork("ncnn 模型", "资源 · ncnn 推理后端的检测、识别与 YOLO 模型",
                            ("#EA580C", "#B45309"), "resource", "ncnn"),
 }
@@ -157,9 +161,9 @@ def draw_teleport(layer: ImageDraw.ImageDraw, box: tuple[float, float, float, fl
     layer.polygon([(cx, cy - inner * 1.35), (cx + inner, cy), (cx, cy + inner * 1.35), (cx - inner, cy)], fill=(0, 0, 0, 60))
 
 
-def draw_language(layer: ImageDraw.ImageDraw, box: tuple[float, float, float, float], unit: float, text: str,
+def draw_language(layer: ImageDraw.ImageDraw, box: tuple[float, float, float, float], unit: float, art: Artwork,
                   font: ImageFont.FreeTypeFont) -> None:
-    """语言图案：两个交叠的对话气泡，前面的写语言代码，下方是意大利三色条。"""
+    """语言图案：两个交叠的对话气泡，前面的写语言代码，下方是三色条。"""
     x0, y0, x1, y1 = box
     w, h = x1 - x0, y1 - y0
     back = [x0 + w * 0.32, y0 + h * 0.06, x1, y0 + h * 0.56]
@@ -170,11 +174,11 @@ def draw_language(layer: ImageDraw.ImageDraw, box: tuple[float, float, float, fl
                    (front[0] + w * 0.28, front[3] - 1)], fill=white(0.92))
     tx = (front[0] + front[2]) / 2
     ty = (front[1] + front[3]) / 2
-    layer.text((tx, ty), text, font=font, fill=(4, 120, 87, 255), anchor="mm")
-    # 意大利三色条
+    layer.text((tx, ty), art.glyph, font=font, fill=hex_rgb(art.colors[0]) + (255,), anchor="mm")
+    # 三色条
     bar_top = y1 - h * 0.04
     third = w * 0.7 / 3
-    for i, color in enumerate(((0, 146, 70, 255), (255, 255, 255, 255), (206, 43, 55, 255))):
+    for i, color in enumerate(art.flag):
         layer.rectangle([x0 + third * i, bar_top, x0 + third * (i + 1), bar_top + h * 0.035], fill=color)
 
 
@@ -197,7 +201,7 @@ def draw_motif(layer: ImageDraw.ImageDraw, art: Artwork, box: tuple[float, float
     elif art.motif == "teleport":
         draw_teleport(layer, box, unit)
     elif art.motif == "language":
-        draw_language(layer, box, unit, art.glyph, font)
+        draw_language(layer, box, unit, art, font)
     elif art.motif == "resource":
         draw_resource(layer, box, unit)
 
@@ -288,7 +292,7 @@ def make_icon(art: Artwork) -> Image.Image:
         font = fit_font(FONT_CANDIDATES, art.glyph, round(side * 0.42), side * 0.7)
         draw.text((side / 2, side * 0.47), art.glyph, font=font, fill=white(1.0), anchor="mm")
         third = side * 0.6 / 3
-        for i, color in enumerate(((0, 146, 70, 255), (255, 255, 255, 255), (206, 43, 55, 255))):
+        for i, color in enumerate(art.flag):
             draw.rectangle([side * 0.2 + third * i, side * 0.74, side * 0.2 + third * (i + 1), side * 0.79], fill=color)
     else:
         # OCR：扫描框加版本号，右下角是语言
