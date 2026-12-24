@@ -29,6 +29,7 @@
     "ppocr_v4_en",
     "experimental_teleport",
     "lang_it",
+    "lang_fr",
     "ncnn_models"
   ]
 }
