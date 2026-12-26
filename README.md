@@ -18,6 +18,7 @@ BetterGI 官方插件的开发仓库。插件机制的设计见主程序仓库�
 
 | 插件标识 | 名称 | 模型 |
 | --- | --- | --- |
+| `ppocr_v6_tiny` | PaddleOCR V6 Tiny | PP-OCRv6 Tiny 超轻量检测 + 识别（ONNX 随插件打包，约 6 MB，简体中文/英文/数字） |
 | `ppocr_v4` | PaddleOCR V4 中文 | PP-OCRv4 检测 + 中文识别 |
 | `ppocr_v4_en` | PaddleOCR V4 英文 | PP-OCRv4 检测 + 英文、数字识别 |
 | `ppocr_v5` | PaddleOCR V5 中文 | PP-OCRv5 检测 + 中文识别（也能识别英文和日文） |

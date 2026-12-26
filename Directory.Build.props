@@ -27,6 +27,6 @@
 		<BgiStoreDir>$(MSBuildThisFileDirectory)store\</BgiStoreDir>
 
 		<!-- PaddleOCR 模型来自 BetterGI.Assets.Model 包，与主程序使用同一版本 -->
-		<BgiAssetsModelVersion>1.0.41</BgiAssetsModelVersion>
+		<BgiAssetsModelVersion>1.0.42</BgiAssetsModelVersion>
 	</PropertyGroup>
 </Project>

@@ -1,0 +1,6 @@
+{
+  "summary": "PP-OCRv6 超轻量模型（约 6 MB），CPU 速度约为内置 V6 Small 的 4~6 倍，适合简体中文和英文。",
+  "categories": [
+    "ocr"
+  ]
+}
