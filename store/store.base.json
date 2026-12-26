@@ -21,6 +21,7 @@
     }
   ],
   "plugin_order": [
+    "ppocr_v6_tiny",
     "ppocr_v5",
     "ppocr_v5_latin",
     "ppocr_v5_eslav",

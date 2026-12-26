@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<!-- 插件标识与名称，写入 plugin.json -->
+		<BgiPluginId>ppocr_v6_tiny</BgiPluginId>
+		<BgiPluginName>PaddleOCR V6 Tiny</BgiPluginName>
+		<Version>1.0.0</Version>
+		<Description>PP-OCRv6 超轻量检测与识别模型（ONNX，约 6 MB），体积约为内置 V6 Small 的 1/5、CPU 推理速度约 4~6 倍；字典精简为中英数及符号（不含日文假名，繁体覆盖不全）。</Description>
+
+		<!-- 模型直接随插件打包（不在 BetterGI.Assets.Model 中），且文件名保持上游的 inference.onnx -->
+		<BgiIncludeSharedSource>false</BgiIncludeSharedSource>
+	</PropertyGroup>
+
+	<!-- 插件自带的 ONNX 模型与配置，按相同相对路径放进插件目录 Models/PaddleOCR/ -->
+	<ItemGroup>
+		<BgiPluginContent Include="Models\**\*" />
+	</ItemGroup>
+
+</Project>
