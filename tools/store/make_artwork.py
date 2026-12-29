@@ -77,6 +77,8 @@ ARTWORKS: dict[str, Artwork] = {
                            ("#334155", "#0EA5E9"), "ocr", "V4", "EN"),
     "experimental_teleport": Artwork("实验传送", "传送 · 页面状态机 · 安全区拖动 · 滑块缩放",
                                      ("#7C3AED", "#C026D3"), "teleport", ""),
+    "gemini_teleport": Artwork("基米传送", "传送 · 耗时代价规划 · 小地图并行定位 · 滚轮微调缩放",
+                               ("#2563EB", "#06B6D4"), "teleport", ""),
     "lang_it": Artwork("意大利语", "语言 · Italiano · 界面语言与游戏语言",
                        ("#047857", "#0F766E"), "language", "IT"),
     "ncnn_models": Artwork("ncnn 模型", "资源 · ncnn 推理后端的检测、识别与 YOLO 模型",

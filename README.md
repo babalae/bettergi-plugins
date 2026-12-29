@@ -9,6 +9,7 @@ BetterGI 官方插件的开发仓库。插件机制的设计见主程序仓库�
 | 插件标识 | 名称 | 说明 |
 | --- | --- | --- |
 | `experimental_teleport` | 实验传送 | PR #3697 的实验性传送：页面状态机、安全区拖动、滑块缩放，带插件设置界面。迁移与未迁移的内容见 [插件说明](src/BetterGI.Plugin.ExperimentalTeleport/README.md) |
+| `gemini_teleport` | 基米传送 | 基于四级定位管线、耗时代价最短路规划、小地图并行定位、仿射死区拖动与滚轮微调缩放的高速稳定传送插件，带独立设置界面。详见 [插件说明](src/BetterGI.Plugin.GeminiTeleport/README.md) |
 
 实现标识为 `experimental_teleport.state_machine`。插件复制 PR 中的整个 `TpTask.cs` 改写为 `ExperimentalTpTask`，实现主程序的 `ITpTask`，经可插拔能力 `ITpTaskFactory` 替换主程序的全部传送与大地图操作。启用后在插件详情页的“功能 › 传送”中选择“实验传送”，参数通过“插件设置”在弹窗中调整。
 
